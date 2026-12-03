@@ -1,10 +1,11 @@
 import { Link } from "expo-router";
-import { Text, View, StyleSheet } from "react-native";
+import { Text, View, StyleSheet, ScrollView } from "react-native";
 
 
 export default function Index() {
   return (
-    <View style={styles.container}>
+    <ScrollView >
+      <View style={styles.container}>
       <Text>Edit src/app/index.tsx to edit this screen.</Text>
       <Link href="/page2" style={styles.link}>
         <Text style={styles.linkText}>ไปหน้าที่ 2</Text>
@@ -46,18 +47,42 @@ export default function Index() {
          <Text style={styles.linkText}>Ex12</Text>
       </Link>
 
-      <Link  href="/app/test-components" style={styles.link}>
+      <Link  href="/test-components" style={styles.link}>
         <Text style={styles.linkText}>Test Components</Text>
       </Link>
-      <Link  href="/app/travel" style={styles.link}>
+      <Link  href="/travel" style={styles.link}>
         <Text style={styles.linkText}>Travel</Text>
       </Link>
 
-      <Link  href="/app/resort" style={styles.link}>
+      <Link  href="/resort" style={styles.link}>
         <Text style={styles.linkText}>Resort</Text>
       </Link>
 
-    </View>
+
+
+
+      <Link href="/health" style={styles.link}>
+         <Text style={styles.linkText}>Health</Text>
+      </Link>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</View>
+    </ScrollView>
   );
 }
 

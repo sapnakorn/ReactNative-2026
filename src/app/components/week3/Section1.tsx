@@ -7,7 +7,7 @@ export default function Section1() {
             <View style={{ flexDirection: 'row' }}>
                 <Image
                     style={{ flex: 1, resizeMode: 'cover', aspectRatio: 5 / 2 }}
-                    source={require('../../assets/week3/room-6.jpg')}
+                    source={require('../../../../assets/week3/room-6.jpg')}
                 />
             </View>
         </View>

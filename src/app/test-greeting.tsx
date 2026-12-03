@@ -1,4 +1,4 @@
-import Greeting from '@/components/Greeting';
+import Greeting from './components/Greeting';
 import { View } from 'react-native';
 
 export default function TestGreeting(){

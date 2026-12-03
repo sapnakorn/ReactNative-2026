@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text } from 'react-native';
-import FontAwesome from 'react-native-vector-icons/FontAwesome';
+import FontAwesome from '@react-native-vector-icons/fontawesome';
 
 export default function Section2() {
     return (
