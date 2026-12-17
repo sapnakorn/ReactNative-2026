@@ -66,6 +66,10 @@ export default function Index() {
       </Link>
 
 
+      <Link href="/home" style={styles.link}>
+         <Text style={styles.linkText}>Home</Text>
+      </Link>
+
 
 
 
